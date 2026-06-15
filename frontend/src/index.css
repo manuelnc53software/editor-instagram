@@ -1,0 +1,107 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900&display=swap");
+
+:root {
+  --orange: #EF7A1E;
+  --orange-600: #D9670F;
+  --orange-700: #B8550E;
+  --orange-300: #F6A862;
+  --orange-100: #FCE3CC;
+  --orange-050: #FDF3E9;
+  --navy: #203E7F;
+  --navy-600: #28488C;
+  --navy-700: #1B356B;
+  --navy-900: #16294F;
+  --navy-300: #6F86B8;
+  --navy-100: #D6DEEE;
+  --navy-050: #EEF2F8;
+  --ink: #15171C;
+  --gray-600: #565B66;
+  --gray-400: #9AA0AC;
+  --gray-200: #E4E7EC;
+  --gray-100: #F1F3F6;
+  --gray-050: #F8F9FB;
+  --bg-dark: #0B0E16;
+  --fg-on-dark-2: #C9CEDA;
+  --success: #2E9E5B;
+  --danger: #D64545;
+  --font-sans: "Poppins", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 18px;
+  --r-pill: 999px;
+  --sh-orange: 0 10px 30px rgba(239, 122, 30, 0.32);
+  --sh-navy: 0 10px 30px rgba(32, 62, 127, 0.28);
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-dark);
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+.profesia-hero-bg {
+  background:
+    radial-gradient(ellipse 80% 70% at 10% 110%, rgba(239, 122, 30, 0.45) 0%, transparent 50%),
+    radial-gradient(ellipse 70% 70% at 95% 5%, rgba(32, 62, 127, 0.65) 0%, transparent 50%),
+    var(--bg-dark);
+}
+
+.profesia-grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/profesia/grain.png");
+  background-size: 320px;
+  opacity: 0.28;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-white transition;
+  background: var(--orange);
+  box-shadow: var(--sh-orange);
+}
+.btn-primary:hover {
+  background: var(--orange-600);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-sm font-semibold transition;
+  border-color: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.card-profesia {
+  @apply rounded-[18px] border border-white/10 bg-white/5 backdrop-blur-sm;
+  box-shadow: 0 4px 12px rgba(21, 23, 28, 0.2);
+}
+
+.eyebrow {
+  @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-widest;
+  background: rgba(239, 122, 30, 0.14);
+  border: 1px solid rgba(239, 122, 30, 0.28);
+  color: var(--orange-300);
+}
+
+.hl {
+  background: var(--orange);
+  color: #fff;
+  padding: 0.04em 0.18em;
+  border-radius: 6px;
+}
+
+input[type="range"] {
+  accent-color: var(--orange);
+}
